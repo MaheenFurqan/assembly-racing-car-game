@@ -2,8 +2,6 @@
 
 A console-based racing game developed in **32-bit x86 Assembly Language (MASM)** using the **Irvine32 library**. The game features two racing environments, four computer-controlled opponents, collectible coins, obstacles, speed boosters, a scoring system, and persistent high-score tracking.
 
-This project was developed as an individual final project for **Computer Organization & Assembly Language (COAL)** at FAST National University of Computer and Emerging Sciences, Islamabad.
-
 ---
 
 ## 📌 Project Overview
