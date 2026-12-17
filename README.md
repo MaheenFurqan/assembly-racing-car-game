@@ -224,11 +224,6 @@ The main learning objectives include:
 ## 👩‍💻 Author
 
 **Maheen Furqan**
-
-BS Artificial Intelligence  
-FAST National University of Computer and Emerging Sciences  
-Islamabad, Pakistan
-
 ---
 
 
